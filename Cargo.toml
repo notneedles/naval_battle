@@ -1,6 +1,8 @@
 [package]
-name = "navalbatlle"
-version = "0.1.0"
-edition = "2021"
+name = "naval_battle"
+version = "0.2.0"
+edition = "2024"
+description = "A French naval battle (bataille navale) game against the computer, in the terminal"
+repository = "https://github.com/cpasneedles/naval_battle"
 
 [dependencies]
