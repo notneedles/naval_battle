@@ -15,7 +15,7 @@ No dependencies: only the Rust standard library.
 
 # Installation
 ```
-git clone https://github.com/cpasneedles/naval_battle.git
+git clone https://github.com/notneedles/naval_battle.git
 cd naval_battle
 cargo run --release
 ```

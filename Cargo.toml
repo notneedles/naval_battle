@@ -3,6 +3,6 @@ name = "naval_battle"
 version = "0.2.0"
 edition = "2024"
 description = "A French naval battle (bataille navale) game against the computer, in the terminal"
-repository = "https://github.com/cpasneedles/naval_battle"
+repository = "https://github.com/notneedles/naval_battle"
 
 [dependencies]
